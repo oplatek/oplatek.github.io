@@ -8,9 +8,9 @@
     "timezone": "America/New_York",
     "country": "US"
   },
-  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-01 (Tuesday) is a regular day: core session 2026-12-01T09:30:00-05:00 (2026-12-01T14:30:00Z) to 2026-12-01T16:00:00-05:00 (2026-12-01T21:00:00Z). This is the published schedule as of 2026-12-02T04:19:39Z, not live exchange status.",
-  "asOf": "2026-12-02T04:19:39Z",
-  "lastCheckedAt": "2026-12-02T04:19:39Z",
+  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-03 (Thursday) is a regular day: core session 2026-12-03T09:30:00-05:00 (2026-12-03T14:30:00Z) to 2026-12-03T16:00:00-05:00 (2026-12-03T21:00:00Z). This is the published schedule as of 2026-12-03T08:56:57Z, not live exchange status.",
+  "asOf": "2026-12-03T08:56:57Z",
+  "lastCheckedAt": "2026-12-03T08:56:57Z",
   "staleAfterDays": 10,
   "stale": false,
   "ageDays": 0,
@@ -19,7 +19,7 @@
     {
       "name": "NYSE holidays & trading hours",
       "url": "https://www.nyse.com/trade/hours-calendars",
-      "fetchedAt": "2026-12-02T04:19:39Z",
+      "fetchedAt": "2026-12-03T08:56:57Z",
       "ok": true,
       "holidaysParsed": 29,
       "earlyClosesParsed": 5
@@ -27,14 +27,14 @@
     {
       "name": "NYSE current trade halts",
       "url": "https://www.nyse.com/api/trade-halts/current/download",
-      "fetchedAt": "2026-12-02T04:19:39Z",
+      "fetchedAt": "2026-12-03T08:56:57Z",
       "ok": true
     }
   ],
-  "today": "2026-12-01",
+  "today": "2026-12-03",
   "window": {
-    "from": "2026-11-28",
-    "to": "2027-04-30"
+    "from": "2026-11-30",
+    "to": "2027-05-02"
   },
   "consolidatedSessions": {
     "timezone": "America/New_York",
@@ -129,24 +129,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-28",
-      "weekday": "Saturday",
-      "type": "weekend",
-      "open": false,
-      "reason": null,
-      "utcOffset": "-05:00",
-      "sessions": null
-    },
-    {
-      "date": "2026-11-29",
-      "weekday": "Sunday",
-      "type": "weekend",
-      "open": false,
-      "reason": null,
-      "utcOffset": "-05:00",
-      "sessions": null
-    },
     {
       "date": "2026-11-30",
       "weekday": "Monday",
@@ -3509,33 +3491,27 @@
           "endUtc": "2027-05-01T00:00:00Z"
         }
       }
+    },
+    {
+      "date": "2027-05-01",
+      "weekday": "Saturday",
+      "type": "weekend",
+      "open": false,
+      "reason": null,
+      "utcOffset": "-04:00",
+      "sessions": null
+    },
+    {
+      "date": "2027-05-02",
+      "weekday": "Sunday",
+      "type": "weekend",
+      "open": false,
+      "reason": null,
+      "utcOffset": "-04:00",
+      "sessions": null
     }
   ],
   "liveWindow": [
-    {
-      "date": "2026-12-01",
-      "type": "regular",
-      "open": true,
-      "reason": null,
-      "pre": "2026-12-01T04:00:00-05:00",
-      "coreStart": "2026-12-01T09:30:00-05:00",
-      "coreEnd": "2026-12-01T16:00:00-05:00",
-      "postEnd": "2026-12-01T20:00:00-05:00",
-      "coreStartUtc": "2026-12-01T14:30:00Z",
-      "coreEndUtc": "2026-12-01T21:00:00Z"
-    },
-    {
-      "date": "2026-12-02",
-      "type": "regular",
-      "open": true,
-      "reason": null,
-      "pre": "2026-12-02T04:00:00-05:00",
-      "coreStart": "2026-12-02T09:30:00-05:00",
-      "coreEnd": "2026-12-02T16:00:00-05:00",
-      "postEnd": "2026-12-02T20:00:00-05:00",
-      "coreStartUtc": "2026-12-02T14:30:00Z",
-      "coreEndUtc": "2026-12-02T21:00:00Z"
-    },
     {
       "date": "2026-12-03",
       "type": "regular",
@@ -4051,6 +4027,30 @@
       "postEnd": "2027-01-14T20:00:00-05:00",
       "coreStartUtc": "2027-01-14T14:30:00Z",
       "coreEndUtc": "2027-01-14T21:00:00Z"
+    },
+    {
+      "date": "2027-01-15",
+      "type": "regular",
+      "open": true,
+      "reason": null,
+      "pre": "2027-01-15T04:00:00-05:00",
+      "coreStart": "2027-01-15T09:30:00-05:00",
+      "coreEnd": "2027-01-15T16:00:00-05:00",
+      "postEnd": "2027-01-15T20:00:00-05:00",
+      "coreStartUtc": "2027-01-15T14:30:00Z",
+      "coreEndUtc": "2027-01-15T21:00:00Z"
+    },
+    {
+      "date": "2027-01-16",
+      "type": "weekend",
+      "open": false,
+      "reason": null,
+      "pre": null,
+      "coreStart": null,
+      "coreEnd": null,
+      "postEnd": null,
+      "coreStartUtc": null,
+      "coreEndUtc": null
     }
   ],
   "holidays": [
@@ -4291,121 +4291,40 @@
   "halts": {
     "source": "https://www.nyse.com/api/trade-halts/current/download",
     "scope": "Single-security trading halts across US exchanges, as published by NYSE. A symbol halt does not close the exchange.",
-    "openHaltCount": 22,
+    "openHaltCount": 13,
     "byExchange": {
+      "Nasdaq": 11,
       "NYSE American": 1,
-      "Nasdaq": 16,
-      "NYSE": 5
+      "NYSE": 1
     },
     "marketWideHalt": false,
     "marketWideHalts": [],
     "symbols": [
       {
-        "date": "2026-12-01",
-        "time": "20:55:00",
-        "symbol": "TOVX",
-        "name": "Theriva Biologics, Inc.",
+        "date": "2026-12-03",
+        "time": "02:30:54",
+        "symbol": "FCHL",
+        "name": "Fitness Champs Holdings Limited Common Stock",
+        "exchange": "Nasdaq",
+        "reason": "News Pending",
+        "resumed": false
+      },
+      {
+        "date": "2026-12-03",
+        "time": "02:30:54",
+        "symbol": "CHSN",
+        "name": "Chanson International Holding Class A Ordinary Shares",
+        "exchange": "Nasdaq",
+        "reason": "News Pending",
+        "resumed": false
+      },
+      {
+        "date": "2026-12-02",
+        "time": "10:09:00",
+        "symbol": "OPTT",
+        "name": "Ocean Power Technologies, Inc.",
         "exchange": "NYSE American",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "20:37:17",
-        "symbol": "HCHL",
-        "name": "Happy City Holdings Limited Class A Ordinary shares",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "19:50:00",
-        "symbol": "SXTPW",
-        "name": "60 Degrees Pharmaceuticals, Inc. Warrant",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "19:50:00",
-        "symbol": "SXTP",
-        "name": "60 Degrees Pharmaceuticals, Inc. Common Stock",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "19:50:00",
-        "symbol": "TGHL",
-        "name": "The GrowHub Limited Class A Ordinary Shares",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "19:50:00",
-        "symbol": "TECH",
-        "name": "Bio-Techne Corp.",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "16:25:46",
-        "symbol": "SST",
-        "name": "System1, Inc.",
-        "exchange": "NYSE",
-        "reason": "News Dissemination",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "08:38:58",
-        "symbol": "HZO",
-        "name": "MarineMax, Inc.",
-        "exchange": "NYSE",
-        "reason": "Merger Effective",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "08:18:04",
-        "symbol": "VAL WS",
-        "name": "Valaris Limited Warrants to purchase Common Shares",
-        "exchange": "NYSE",
-        "reason": "Merger Effective",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "08:17:34",
-        "symbol": "VAL",
-        "name": "Valaris Limited",
-        "exchange": "NYSE",
-        "reason": "Merger Effective",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "02:17:37",
-        "symbol": "PSNL",
-        "name": "Personalis, Inc. Common Stock",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-01",
-        "time": "02:17:37",
-        "symbol": "DSGR",
-        "name": "Distribution Solutions Group, Inc. Common Stock",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
+        "reason": "Regulatory Concern",
         "resumed": false
       },
       {
@@ -4500,7 +4419,7 @@
       }
     ],
     "truncated": false,
-    "fetchedAt": "2026-12-02T04:19:39Z"
+    "fetchedAt": "2026-12-03T08:56:57Z"
   },
   "meta": {
     "generator": "utils/nyse/build-nyse-hours.mjs",
