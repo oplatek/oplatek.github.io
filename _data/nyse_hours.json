@@ -8,12 +8,12 @@
     "timezone": "America/New_York",
     "country": "US"
   },
-  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-08 (Tuesday) is a regular day: core session 2026-12-08T09:30:00-05:00 (2026-12-08T14:30:00Z) to 2026-12-08T16:00:00-05:00 (2026-12-08T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
+  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-09 (Wednesday) is a regular day: core session 2026-12-09T09:30:00-05:00 (2026-12-09T14:30:00Z) to 2026-12-09T16:00:00-05:00 (2026-12-09T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
   "asOf": "2026-12-06T16:18:52Z",
-  "lastCheckedAt": "2026-12-08T19:28:14Z",
+  "lastCheckedAt": "2026-12-09T22:21:11Z",
   "staleAfterDays": 10,
   "stale": false,
-  "ageDays": 2.13,
+  "ageDays": 3.25,
   "warnings": [
     "holiday calendar scrape failed (holiday table header row not found); keeping previously stored calendar"
   ],
@@ -21,21 +21,21 @@
     {
       "name": "NYSE holidays & trading hours",
       "url": "https://www.nyse.com/trade/hours-calendars",
-      "fetchedAt": "2026-12-08T19:28:14Z",
+      "fetchedAt": "2026-12-09T22:21:11Z",
       "ok": false,
       "error": "holiday table header row not found"
     },
     {
       "name": "NYSE current trade halts",
       "url": "https://www.nyse.com/api/trade-halts/current/download",
-      "fetchedAt": "2026-12-08T19:28:14Z",
+      "fetchedAt": "2026-12-09T22:21:11Z",
       "ok": true
     }
   ],
-  "today": "2026-12-08",
+  "today": "2026-12-09",
   "window": {
-    "from": "2026-12-05",
-    "to": "2027-05-07"
+    "from": "2026-12-06",
+    "to": "2027-05-08"
   },
   "consolidatedSessions": {
     "timezone": "America/New_York",
@@ -130,15 +130,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-12-05",
-      "weekday": "Saturday",
-      "type": "weekend",
-      "open": false,
-      "reason": null,
-      "utcOffset": "-05:00",
-      "sessions": null
-    },
     {
       "date": "2026-12-06",
       "weekday": "Sunday",
@@ -3510,21 +3501,18 @@
           "endUtc": "2027-05-08T00:00:00Z"
         }
       }
+    },
+    {
+      "date": "2027-05-08",
+      "weekday": "Saturday",
+      "type": "weekend",
+      "open": false,
+      "reason": null,
+      "utcOffset": "-04:00",
+      "sessions": null
     }
   ],
   "liveWindow": [
-    {
-      "date": "2026-12-08",
-      "type": "regular",
-      "open": true,
-      "reason": null,
-      "pre": "2026-12-08T04:00:00-05:00",
-      "coreStart": "2026-12-08T09:30:00-05:00",
-      "coreEnd": "2026-12-08T16:00:00-05:00",
-      "postEnd": "2026-12-08T20:00:00-05:00",
-      "coreStartUtc": "2026-12-08T14:30:00Z",
-      "coreEndUtc": "2026-12-08T21:00:00Z"
-    },
     {
       "date": "2026-12-09",
       "type": "regular",
@@ -4052,6 +4040,18 @@
       "postEnd": "2027-01-21T20:00:00-05:00",
       "coreStartUtc": "2027-01-21T14:30:00Z",
       "coreEndUtc": "2027-01-21T21:00:00Z"
+    },
+    {
+      "date": "2027-01-22",
+      "type": "regular",
+      "open": true,
+      "reason": null,
+      "pre": "2027-01-22T04:00:00-05:00",
+      "coreStart": "2027-01-22T09:30:00-05:00",
+      "coreEnd": "2027-01-22T16:00:00-05:00",
+      "postEnd": "2027-01-22T20:00:00-05:00",
+      "coreStartUtc": "2027-01-22T14:30:00Z",
+      "coreEndUtc": "2027-01-22T21:00:00Z"
     }
   ],
   "holidays": [
@@ -4292,14 +4292,24 @@
   "halts": {
     "source": "https://www.nyse.com/api/trade-halts/current/download",
     "scope": "Single-security trading halts across US exchanges, as published by NYSE. A symbol halt does not close the exchange.",
-    "openHaltCount": 10,
+    "openHaltCount": 11,
     "byExchange": {
+      "NYSE": 1,
       "NYSE American": 1,
       "Nasdaq": 9
     },
     "marketWideHalt": false,
     "marketWideHalts": [],
     "symbols": [
+      {
+        "date": "2026-12-09",
+        "time": "15:43:58",
+        "symbol": "LVWR",
+        "name": "LiveWire Group, Inc.",
+        "exchange": "NYSE",
+        "reason": "Regulatory Concern",
+        "resumed": false
+      },
       {
         "date": "2026-12-02",
         "time": "10:09:00",
@@ -4392,7 +4402,7 @@
       }
     ],
     "truncated": false,
-    "fetchedAt": "2026-12-08T19:28:14Z"
+    "fetchedAt": "2026-12-09T22:21:11Z"
   },
   "meta": {
     "generator": "utils/nyse/build-nyse-hours.mjs",
