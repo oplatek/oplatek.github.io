@@ -8,12 +8,12 @@
     "timezone": "America/New_York",
     "country": "US"
   },
-  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-09 (Wednesday) is a regular day: core session 2026-12-09T09:30:00-05:00 (2026-12-09T14:30:00Z) to 2026-12-09T16:00:00-05:00 (2026-12-09T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
+  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-10 (Thursday) is a regular day: core session 2026-12-10T09:30:00-05:00 (2026-12-10T14:30:00Z) to 2026-12-10T16:00:00-05:00 (2026-12-10T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
   "asOf": "2026-12-06T16:18:52Z",
-  "lastCheckedAt": "2026-12-09T22:21:11Z",
+  "lastCheckedAt": "2026-12-10T23:59:54Z",
   "staleAfterDays": 10,
   "stale": false,
-  "ageDays": 3.25,
+  "ageDays": 4.32,
   "warnings": [
     "holiday calendar scrape failed (holiday table header row not found); keeping previously stored calendar"
   ],
@@ -21,21 +21,21 @@
     {
       "name": "NYSE holidays & trading hours",
       "url": "https://www.nyse.com/trade/hours-calendars",
-      "fetchedAt": "2026-12-09T22:21:11Z",
+      "fetchedAt": "2026-12-10T23:59:54Z",
       "ok": false,
       "error": "holiday table header row not found"
     },
     {
       "name": "NYSE current trade halts",
       "url": "https://www.nyse.com/api/trade-halts/current/download",
-      "fetchedAt": "2026-12-09T22:21:11Z",
+      "fetchedAt": "2026-12-10T23:59:54Z",
       "ok": true
     }
   ],
-  "today": "2026-12-09",
+  "today": "2026-12-10",
   "window": {
-    "from": "2026-12-06",
-    "to": "2027-05-08"
+    "from": "2026-12-07",
+    "to": "2027-05-09"
   },
   "consolidatedSessions": {
     "timezone": "America/New_York",
@@ -130,15 +130,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-12-06",
-      "weekday": "Sunday",
-      "type": "weekend",
-      "open": false,
-      "reason": null,
-      "utcOffset": "-05:00",
-      "sessions": null
-    },
     {
       "date": "2026-12-07",
       "weekday": "Monday",
@@ -3510,21 +3501,18 @@
       "reason": null,
       "utcOffset": "-04:00",
       "sessions": null
+    },
+    {
+      "date": "2027-05-09",
+      "weekday": "Sunday",
+      "type": "weekend",
+      "open": false,
+      "reason": null,
+      "utcOffset": "-04:00",
+      "sessions": null
     }
   ],
   "liveWindow": [
-    {
-      "date": "2026-12-09",
-      "type": "regular",
-      "open": true,
-      "reason": null,
-      "pre": "2026-12-09T04:00:00-05:00",
-      "coreStart": "2026-12-09T09:30:00-05:00",
-      "coreEnd": "2026-12-09T16:00:00-05:00",
-      "postEnd": "2026-12-09T20:00:00-05:00",
-      "coreStartUtc": "2026-12-09T14:30:00Z",
-      "coreEndUtc": "2026-12-09T21:00:00Z"
-    },
     {
       "date": "2026-12-10",
       "type": "regular",
@@ -4052,6 +4040,18 @@
       "postEnd": "2027-01-22T20:00:00-05:00",
       "coreStartUtc": "2027-01-22T14:30:00Z",
       "coreEndUtc": "2027-01-22T21:00:00Z"
+    },
+    {
+      "date": "2027-01-23",
+      "type": "weekend",
+      "open": false,
+      "reason": null,
+      "pre": null,
+      "coreStart": null,
+      "coreEnd": null,
+      "postEnd": null,
+      "coreStartUtc": null,
+      "coreEndUtc": null
     }
   ],
   "holidays": [
@@ -4292,15 +4292,24 @@
   "halts": {
     "source": "https://www.nyse.com/api/trade-halts/current/download",
     "scope": "Single-security trading halts across US exchanges, as published by NYSE. A symbol halt does not close the exchange.",
-    "openHaltCount": 11,
+    "openHaltCount": 12,
     "byExchange": {
+      "NYSE American": 2,
       "NYSE": 1,
-      "NYSE American": 1,
       "Nasdaq": 9
     },
     "marketWideHalt": false,
     "marketWideHalts": [],
     "symbols": [
+      {
+        "date": "2026-12-10",
+        "time": "16:12:30",
+        "symbol": "BURU",
+        "name": "Nuburu, Inc.",
+        "exchange": "NYSE American",
+        "reason": "News Dissemination",
+        "resumed": false
+      },
       {
         "date": "2026-12-09",
         "time": "15:43:58",
@@ -4402,7 +4411,7 @@
       }
     ],
     "truncated": false,
-    "fetchedAt": "2026-12-09T22:21:11Z"
+    "fetchedAt": "2026-12-10T23:59:54Z"
   },
   "meta": {
     "generator": "utils/nyse/build-nyse-hours.mjs",
