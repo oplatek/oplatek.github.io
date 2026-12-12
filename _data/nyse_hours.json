@@ -8,12 +8,12 @@
     "timezone": "America/New_York",
     "country": "US"
   },
-  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-10 (Thursday) is a regular day: core session 2026-12-10T09:30:00-05:00 (2026-12-10T14:30:00Z) to 2026-12-10T16:00:00-05:00 (2026-12-10T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
+  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-11 (Friday) is a regular day: core session 2026-12-11T09:30:00-05:00 (2026-12-11T14:30:00Z) to 2026-12-11T16:00:00-05:00 (2026-12-11T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
   "asOf": "2026-12-06T16:18:52Z",
-  "lastCheckedAt": "2026-12-10T23:59:54Z",
+  "lastCheckedAt": "2026-12-12T00:24:28Z",
   "staleAfterDays": 10,
   "stale": false,
-  "ageDays": 4.32,
+  "ageDays": 5.34,
   "warnings": [
     "holiday calendar scrape failed (holiday table header row not found); keeping previously stored calendar"
   ],
@@ -21,21 +21,21 @@
     {
       "name": "NYSE holidays & trading hours",
       "url": "https://www.nyse.com/trade/hours-calendars",
-      "fetchedAt": "2026-12-10T23:59:54Z",
+      "fetchedAt": "2026-12-12T00:24:28Z",
       "ok": false,
       "error": "holiday table header row not found"
     },
     {
       "name": "NYSE current trade halts",
       "url": "https://www.nyse.com/api/trade-halts/current/download",
-      "fetchedAt": "2026-12-10T23:59:54Z",
+      "fetchedAt": "2026-12-12T00:24:28Z",
       "ok": true
     }
   ],
-  "today": "2026-12-10",
+  "today": "2026-12-11",
   "window": {
-    "from": "2026-12-07",
-    "to": "2027-05-09"
+    "from": "2026-12-08",
+    "to": "2027-05-10"
   },
   "consolidatedSessions": {
     "timezone": "America/New_York",
@@ -130,34 +130,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-12-07",
-      "weekday": "Monday",
-      "type": "regular",
-      "open": true,
-      "reason": null,
-      "utcOffset": "-05:00",
-      "sessions": {
-        "preMarket": {
-          "start": "2026-12-07T04:00:00-05:00",
-          "end": "2026-12-07T09:30:00-05:00",
-          "startUtc": "2026-12-07T09:00:00Z",
-          "endUtc": "2026-12-07T14:30:00Z"
-        },
-        "core": {
-          "start": "2026-12-07T09:30:00-05:00",
-          "end": "2026-12-07T16:00:00-05:00",
-          "startUtc": "2026-12-07T14:30:00Z",
-          "endUtc": "2026-12-07T21:00:00Z"
-        },
-        "afterHours": {
-          "start": "2026-12-07T16:00:00-05:00",
-          "end": "2026-12-07T20:00:00-05:00",
-          "startUtc": "2026-12-07T21:00:00Z",
-          "endUtc": "2026-12-08T01:00:00Z"
-        }
-      }
-    },
     {
       "date": "2026-12-08",
       "weekday": "Tuesday",
@@ -3510,21 +3482,37 @@
       "reason": null,
       "utcOffset": "-04:00",
       "sessions": null
-    }
-  ],
-  "liveWindow": [
+    },
     {
-      "date": "2026-12-10",
+      "date": "2027-05-10",
+      "weekday": "Monday",
       "type": "regular",
       "open": true,
       "reason": null,
-      "pre": "2026-12-10T04:00:00-05:00",
-      "coreStart": "2026-12-10T09:30:00-05:00",
-      "coreEnd": "2026-12-10T16:00:00-05:00",
-      "postEnd": "2026-12-10T20:00:00-05:00",
-      "coreStartUtc": "2026-12-10T14:30:00Z",
-      "coreEndUtc": "2026-12-10T21:00:00Z"
-    },
+      "utcOffset": "-04:00",
+      "sessions": {
+        "preMarket": {
+          "start": "2027-05-10T04:00:00-04:00",
+          "end": "2027-05-10T09:30:00-04:00",
+          "startUtc": "2027-05-10T08:00:00Z",
+          "endUtc": "2027-05-10T13:30:00Z"
+        },
+        "core": {
+          "start": "2027-05-10T09:30:00-04:00",
+          "end": "2027-05-10T16:00:00-04:00",
+          "startUtc": "2027-05-10T13:30:00Z",
+          "endUtc": "2027-05-10T20:00:00Z"
+        },
+        "afterHours": {
+          "start": "2027-05-10T16:00:00-04:00",
+          "end": "2027-05-10T20:00:00-04:00",
+          "startUtc": "2027-05-10T20:00:00Z",
+          "endUtc": "2027-05-11T00:00:00Z"
+        }
+      }
+    }
+  ],
+  "liveWindow": [
     {
       "date": "2026-12-11",
       "type": "regular",
@@ -4052,6 +4040,18 @@
       "postEnd": null,
       "coreStartUtc": null,
       "coreEndUtc": null
+    },
+    {
+      "date": "2027-01-24",
+      "type": "weekend",
+      "open": false,
+      "reason": null,
+      "pre": null,
+      "coreStart": null,
+      "coreEnd": null,
+      "postEnd": null,
+      "coreStartUtc": null,
+      "coreEndUtc": null
     }
   ],
   "holidays": [
@@ -4294,29 +4294,29 @@
     "scope": "Single-security trading halts across US exchanges, as published by NYSE. A symbol halt does not close the exchange.",
     "openHaltCount": 12,
     "byExchange": {
-      "NYSE American": 2,
-      "NYSE": 1,
+      "NYSE": 2,
+      "NYSE American": 1,
       "Nasdaq": 9
     },
     "marketWideHalt": false,
     "marketWideHalts": [],
     "symbols": [
       {
-        "date": "2026-12-10",
-        "time": "16:12:30",
-        "symbol": "BURU",
-        "name": "Nuburu, Inc.",
-        "exchange": "NYSE American",
-        "reason": "News Dissemination",
+        "date": "2026-12-11",
+        "time": "16:32:06",
+        "symbol": "STEM",
+        "name": "Stem, Inc.",
+        "exchange": "NYSE",
+        "reason": "News Pending",
         "resumed": false
       },
       {
-        "date": "2026-12-09",
-        "time": "15:43:58",
-        "symbol": "LVWR",
-        "name": "LiveWire Group, Inc.",
+        "date": "2026-12-11",
+        "time": "08:54:19",
+        "symbol": "OGN",
+        "name": "Organon & Co.",
         "exchange": "NYSE",
-        "reason": "Regulatory Concern",
+        "reason": "Merger Effective",
         "resumed": false
       },
       {
@@ -4411,7 +4411,7 @@
       }
     ],
     "truncated": false,
-    "fetchedAt": "2026-12-10T23:59:54Z"
+    "fetchedAt": "2026-12-12T00:24:28Z"
   },
   "meta": {
     "generator": "utils/nyse/build-nyse-hours.mjs",
