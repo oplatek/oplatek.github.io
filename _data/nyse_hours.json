@@ -8,12 +8,12 @@
     "timezone": "America/New_York",
     "country": "US"
   },
-  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-14 (Monday) is a regular day: core session 2026-12-14T09:30:00-05:00 (2026-12-14T14:30:00Z) to 2026-12-14T16:00:00-05:00 (2026-12-14T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
+  "summary": "NYSE core trading runs 09:30–16:00 America/New_York, Monday to Friday, except on the listed holidays. Pre-market is 04:00–09:30 (NYSE Arca; 07:00 on American/National/Texas) and after-hours is 16:00–20:00. 2026-12-15 (Tuesday) is a regular day: core session 2026-12-15T09:30:00-05:00 (2026-12-15T14:30:00Z) to 2026-12-15T16:00:00-05:00 (2026-12-15T21:00:00Z). This is the published schedule as of 2026-12-06T16:18:52Z, not live exchange status.",
   "asOf": "2026-12-06T16:18:52Z",
-  "lastCheckedAt": "2026-12-15T03:30:33Z",
+  "lastCheckedAt": "2026-12-16T02:54:27Z",
   "staleAfterDays": 10,
   "stale": false,
-  "ageDays": 8.47,
+  "ageDays": 9.44,
   "warnings": [
     "holiday calendar scrape failed (holiday table header row not found); keeping previously stored calendar"
   ],
@@ -21,21 +21,21 @@
     {
       "name": "NYSE holidays & trading hours",
       "url": "https://www.nyse.com/trade/hours-calendars",
-      "fetchedAt": "2026-12-15T03:30:33Z",
+      "fetchedAt": "2026-12-16T02:54:27Z",
       "ok": false,
       "error": "holiday table header row not found"
     },
     {
       "name": "NYSE current trade halts",
       "url": "https://www.nyse.com/api/trade-halts/current/download",
-      "fetchedAt": "2026-12-15T03:30:33Z",
+      "fetchedAt": "2026-12-16T02:54:27Z",
       "ok": true
     }
   ],
-  "today": "2026-12-14",
+  "today": "2026-12-15",
   "window": {
-    "from": "2026-12-11",
-    "to": "2027-05-13"
+    "from": "2026-12-12",
+    "to": "2027-05-14"
   },
   "consolidatedSessions": {
     "timezone": "America/New_York",
@@ -130,34 +130,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-12-11",
-      "weekday": "Friday",
-      "type": "regular",
-      "open": true,
-      "reason": null,
-      "utcOffset": "-05:00",
-      "sessions": {
-        "preMarket": {
-          "start": "2026-12-11T04:00:00-05:00",
-          "end": "2026-12-11T09:30:00-05:00",
-          "startUtc": "2026-12-11T09:00:00Z",
-          "endUtc": "2026-12-11T14:30:00Z"
-        },
-        "core": {
-          "start": "2026-12-11T09:30:00-05:00",
-          "end": "2026-12-11T16:00:00-05:00",
-          "startUtc": "2026-12-11T14:30:00Z",
-          "endUtc": "2026-12-11T21:00:00Z"
-        },
-        "afterHours": {
-          "start": "2026-12-11T16:00:00-05:00",
-          "end": "2026-12-11T20:00:00-05:00",
-          "startUtc": "2026-12-11T21:00:00Z",
-          "endUtc": "2026-12-12T01:00:00Z"
-        }
-      }
-    },
     {
       "date": "2026-12-12",
       "weekday": "Saturday",
@@ -3510,21 +3482,37 @@
           "endUtc": "2027-05-14T00:00:00Z"
         }
       }
-    }
-  ],
-  "liveWindow": [
+    },
     {
-      "date": "2026-12-14",
+      "date": "2027-05-14",
+      "weekday": "Friday",
       "type": "regular",
       "open": true,
       "reason": null,
-      "pre": "2026-12-14T04:00:00-05:00",
-      "coreStart": "2026-12-14T09:30:00-05:00",
-      "coreEnd": "2026-12-14T16:00:00-05:00",
-      "postEnd": "2026-12-14T20:00:00-05:00",
-      "coreStartUtc": "2026-12-14T14:30:00Z",
-      "coreEndUtc": "2026-12-14T21:00:00Z"
-    },
+      "utcOffset": "-04:00",
+      "sessions": {
+        "preMarket": {
+          "start": "2027-05-14T04:00:00-04:00",
+          "end": "2027-05-14T09:30:00-04:00",
+          "startUtc": "2027-05-14T08:00:00Z",
+          "endUtc": "2027-05-14T13:30:00Z"
+        },
+        "core": {
+          "start": "2027-05-14T09:30:00-04:00",
+          "end": "2027-05-14T16:00:00-04:00",
+          "startUtc": "2027-05-14T13:30:00Z",
+          "endUtc": "2027-05-14T20:00:00Z"
+        },
+        "afterHours": {
+          "start": "2027-05-14T16:00:00-04:00",
+          "end": "2027-05-14T20:00:00-04:00",
+          "startUtc": "2027-05-14T20:00:00Z",
+          "endUtc": "2027-05-15T00:00:00Z"
+        }
+      }
+    }
+  ],
+  "liveWindow": [
     {
       "date": "2026-12-15",
       "type": "regular",
@@ -4052,6 +4040,18 @@
       "postEnd": "2027-01-27T20:00:00-05:00",
       "coreStartUtc": "2027-01-27T14:30:00Z",
       "coreEndUtc": "2027-01-27T21:00:00Z"
+    },
+    {
+      "date": "2027-01-28",
+      "type": "regular",
+      "open": true,
+      "reason": null,
+      "pre": "2027-01-28T04:00:00-05:00",
+      "coreStart": "2027-01-28T09:30:00-05:00",
+      "coreEnd": "2027-01-28T16:00:00-05:00",
+      "postEnd": "2027-01-28T20:00:00-05:00",
+      "coreStartUtc": "2027-01-28T14:30:00Z",
+      "coreEndUtc": "2027-01-28T21:00:00Z"
     }
   ],
   "holidays": [
@@ -4292,28 +4292,43 @@
   "halts": {
     "source": "https://www.nyse.com/api/trade-halts/current/download",
     "scope": "Single-security trading halts across US exchanges, as published by NYSE. A symbol halt does not close the exchange.",
-    "openHaltCount": 31,
+    "openHaltCount": 14,
     "byExchange": {
-      "Nasdaq": 15,
-      "Cboe BZX": 14,
-      "NYSE American": 1,
-      "NYSE Arca": 1
+      "Nasdaq": 14
     },
     "marketWideHalt": false,
     "marketWideHalts": [],
     "symbols": [
       {
-        "date": "2026-12-14",
-        "time": "20:57:00",
-        "symbol": "COMT",
-        "name": "iShares U.S. ETF Trust iShares GSCI Commodity Dynamic Roll Strategy ETF",
+        "date": "2026-12-15",
+        "time": "20:56:00",
+        "symbol": "NTAQW",
+        "name": "KRAKacquisition Corp Warrants",
         "exchange": "Nasdaq",
         "reason": "News Pending",
         "resumed": false
       },
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "time": "20:56:00",
+        "symbol": "NTAQU",
+        "name": "KRAKacquisition Corp Unit",
+        "exchange": "Nasdaq",
+        "reason": "News Pending",
+        "resumed": false
+      },
+      {
+        "date": "2026-12-15",
+        "time": "20:56:00",
+        "symbol": "NTAQ",
+        "name": "KRAKacquisition Corp Class A Ordinary Shares",
+        "exchange": "Nasdaq",
+        "reason": "News Pending",
+        "resumed": false
+      },
+      {
+        "date": "2026-12-15",
+        "time": "20:37:21",
         "symbol": "MGN",
         "name": "Megan Holdings Limited Class A Ordinary Shares",
         "exchange": "Nasdaq",
@@ -4321,181 +4336,10 @@
         "resumed": false
       },
       {
-        "date": "2026-12-14",
-        "time": "20:56:00",
-        "symbol": "SLTE",
-        "name": "Slate Medicines, Inc. Common Stock",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:56:00",
-        "symbol": "BGL",
-        "name": "Blue Gold Limited Class A Ordinary Shares",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:01",
-        "symbol": "ARCX",
-        "name": "Tradr 2X Long ACHR Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:01",
-        "symbol": "QBTX",
-        "name": "Tradr 2X Long QBTS Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "LWLX",
-        "name": "Tradr 2X Long LWLG Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "RMBX",
-        "name": "Tradr 2X Long RMBS Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "COHX",
-        "name": "Tradr 2X Long COHR Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "PATX",
-        "name": "Tradr 2X Long PATH Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "ONDU",
-        "name": "Tradr 2X Long ONDS Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "NVTX",
-        "name": "Tradr 2X Long NVTS Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "NEBX",
-        "name": "Tradr 2X Long NBIS Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "IGC",
-        "name": "IGC Pharma, Inc.",
-        "exchange": "NYSE American",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "TBIT",
-        "name": "21shares Bitcoin ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "EQLT",
-        "name": "iShares MSCI Emerging Markets Quality Factor ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "UPSX",
-        "name": "Tradr 2X Long UPST Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "WDCX",
-        "name": "Tradr 2X Long WDC Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:55:00",
-        "symbol": "WULX",
-        "name": "Tradr 2X Long WULF Daily ETF",
-        "exchange": "Cboe BZX",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:37:19",
+        "date": "2026-12-15",
+        "time": "20:37:21",
         "symbol": "HCHL",
         "name": "Happy City Holdings Limited Class A Ordinary shares",
-        "exchange": "Nasdaq",
-        "reason": "News Pending",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:37:19",
-        "symbol": "EFZ",
-        "name": "ProShares Trust Short MSCI EAFE",
-        "exchange": "NYSE Arca",
-        "reason": "Corporate Action",
-        "resumed": false
-      },
-      {
-        "date": "2026-12-14",
-        "time": "19:50:00",
-        "symbol": "MGN",
-        "name": "Megan Holdings Limited Class A Ordinary Shares",
         "exchange": "Nasdaq",
         "reason": "News Pending",
         "resumed": false
@@ -4583,7 +4427,7 @@
       }
     ],
     "truncated": false,
-    "fetchedAt": "2026-12-15T03:30:33Z"
+    "fetchedAt": "2026-12-16T02:54:27Z"
   },
   "meta": {
     "generator": "utils/nyse/build-nyse-hours.mjs",
